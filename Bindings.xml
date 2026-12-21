@@ -1,0 +1,34 @@
+<Bindings>
+  <Binding name="PREDATOR_SIG_IDLE" header="PREDATOR">Predator_OnHuntSignal("idle")</Binding>
+  <Binding name="PREDATOR_SIG_QUEUED">Predator_OnHuntSignal("queued")</Binding>
+  <Binding name="PREDATOR_SIG_HUNTED">Predator_OnHuntSignal("hunted")</Binding>
+  <Binding name="PREDATOR_SIG_PREY_ZONE">Predator_OnHuntSignal("prey_zone")</Binding>
+  <Binding name="PREDATOR_SIG_PREY_NEAR">Predator_OnHuntSignal("prey_near")</Binding>
+  <Binding name="PREDATOR_SIG_HUNTER_NEAR">Predator_OnHuntSignal("hunter_near")</Binding>
+  <Binding name="PREDATOR_SIG_FORFEIT">Predator_OnHuntSignal("forfeit")</Binding>
+  <Binding name="PREDATOR_SIG_LOCKED">Predator_OnHuntSignal("locked")</Binding>
+  <Binding name="PREDATOR_SIG_PREY_N">Predator_OnHuntSignal("prey_north")</Binding>
+  <Binding name="PREDATOR_SIG_PREY_NE">Predator_OnHuntSignal("prey_north_east")</Binding>
+  <Binding name="PREDATOR_SIG_PREY_E">Predator_OnHuntSignal("prey_east")</Binding>
+  <Binding name="PREDATOR_SIG_PREY_SE">Predator_OnHuntSignal("prey_south_east")</Binding>
+  <Binding name="PREDATOR_SIG_PREY_S">Predator_OnHuntSignal("prey_south")</Binding>
+  <Binding name="PREDATOR_SIG_PREY_SW">Predator_OnHuntSignal("prey_south_west")</Binding>
+  <Binding name="PREDATOR_SIG_PREY_W">Predator_OnHuntSignal("prey_west")</Binding>
+  <Binding name="PREDATOR_SIG_PREY_NW">Predator_OnHuntSignal("prey_north_west")</Binding>
+  <Binding name="PREDATOR_SIG_HUNTER_N">Predator_OnHuntSignal("hunter_north")</Binding>
+  <Binding name="PREDATOR_SIG_HUNTER_NE">Predator_OnHuntSignal("hunter_north_east")</Binding>
+  <Binding name="PREDATOR_SIG_HUNTER_E">Predator_OnHuntSignal("hunter_east")</Binding>
+  <Binding name="PREDATOR_SIG_HUNTER_SE">Predator_OnHuntSignal("hunter_south_east")</Binding>
+  <Binding name="PREDATOR_SIG_HUNTER_S">Predator_OnHuntSignal("hunter_south")</Binding>
+  <Binding name="PREDATOR_SIG_HUNTER_SW">Predator_OnHuntSignal("hunter_south_west")</Binding>
+  <Binding name="PREDATOR_SIG_HUNTER_W">Predator_OnHuntSignal("hunter_west")</Binding>
+  <Binding name="PREDATOR_SIG_HUNTER_NW">Predator_OnHuntSignal("hunter_north_west")</Binding>
+  <Binding name="PREDATOR_ZONE_0">Predator_OnZoneDigit(0)</Binding>
+  <Binding name="PREDATOR_ZONE_1">Predator_OnZoneDigit(1)</Binding>
+  <Binding name="PREDATOR_ZONE_2">Predator_OnZoneDigit(2)</Binding>
+  <Binding name="PREDATOR_ZONE_3">Predator_OnZoneDigit(3)</Binding>
+  <Binding name="PREDATOR_ZONE_4">Predator_OnZoneDigit(4)</Binding>
+  <Binding name="PREDATOR_ZONE_5">Predator_OnZoneDigit(5)</Binding>
+  <Binding name="PREDATOR_ZONE_6">Predator_OnZoneDigit(6)</Binding>
+  <Binding name="PREDATOR_ZONE_7">Predator_OnZoneDigit(7)</Binding>
+</Bindings>

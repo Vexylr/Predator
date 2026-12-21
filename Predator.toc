@@ -1,0 +1,10 @@
+## Interface: 50400
+## Title: Predator
+## Notes: Predator
+## Author: Karma
+## Version: 0.6.2
+## SavedVariables: PredatorDB
+
+Inbox.lua
+Predator.lua
+PredatorLink.lua
